@@ -1,3 +1,4 @@
+* tag and attribute names must be in lower case;
 * for non-empty elements, end tags are required
 ```html
 <!-- BAD -->
